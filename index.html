@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> أثر - القرى السياحية</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700&family=Amiri&family=Tajawal&family=Scheherazade+New&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header id="header">
+  <div class="logo">أثر</div>
+  <nav>
+    <ul>
+      <li><a href="#hero">الرئيسية</a></li>
+      <li><a href="#cards">القرى</a></li>
+      <li><a href="#map">الخريطة</a></li>
+      <li><a href="#daily">المعلومة اليومية</a></li>
+      <li><a href="#about">عن المشروع</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero" id="hero">
+  <h1>أثر - رحلة القرى التاريخية</h1>
+  <p>اكتشف تاريخ القرى السياحية في المملكة: رجال المع، شدا الأعلى، وذي عين، عبر تجربة سياحية وثقافية تفاعلية ممتعة.</p>
+</section>
+
+<section class="cards" id="cards">
+  <div class="card" onclick="openModal('alrujal')">
+    <img src="images/rujal1.jpeg" alt="رجال المع">
+    <div class="card-content">
+      <h3>رجال المع</h3>
+      <p>قرية تاريخية غنية بالعمارة الحجرية والمباني التراثية.</p>
+    </div>
+  </div>
+
+
+  <div class="card" onclick="openModal('shada')">
+    <img src="images/shada1.jpeg" alt="شدا الأعلى">
+    <div class="card-content">
+      <h3>شدا الأعلى</h3>
+      <p>قرية جبلية ذات مناظر طبيعية خلابة وهندسة معمارية تقليدية.</p>
+    </div>
+  </div>
+
+  <div class="card" onclick="openModal('dhiain')">
+    <img src="images/dhiain1.jpeg" alt="ذي عين">
+    <div class="card-content">
+      <h3>ذي عين</h3>
+      <p>واحة تاريخية تجمع بين الطبيعة والمباني التراثية الساحرة.</p>
+    </div>
+  </div>
+</section>
+
+<div class="modal" id="modal">
+  <div class="modal-content">
+    <span class="close-btn" onclick="closeModal()">&times;</span>
+    <img src="" id="modal-img" alt="">
+    <h3 id="modal-title"></h3>
+    <p id="modal-desc"></p>
+    <div class="carousel-controls">
+      <button onclick="prevImage()">&#10094;</button>
+      <button onclick="nextImage()">&#10095;</button>
+    </div>
+  </div>
+</div>
+
+<section class="map-container">
+  <div id="map" style="width: 100%; height: 500px; border-radius: 15px;"></div>
+</section>
+
+<link
+  rel="stylesheet"
+  href="https://unpkg.com/leaflet/dist/leaflet.css"
+/>
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+
+<footer>
+  <div class="footer-content">
+    <p>© 2026 منصة أثر – جميع الحقوق محفوظة</p>
+    <ul class="socials">
+      <li><a href="#">فيسبوك</a></li>
+      <li><a href="#">تويتر</a></li>
+      <li><a href="#">انستجرام</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
